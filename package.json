@@ -1,0 +1,16 @@
+{
+  "name": "concessionnaire-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord de gestion de concessionnaire : ventes, bénéfices, salaires (%), panneau employé, reçus de caisse.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
